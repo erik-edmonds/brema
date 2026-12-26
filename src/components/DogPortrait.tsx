@@ -1,7 +1,10 @@
+"use client";
+
 import * as d3 from "@/lib/viz/d3";
-import { useId } from "react";
+import { useEffect, useId, useRef, useState, type CSSProperties } from "react";
 import { COAT_HEX, REASON_COLOR } from "@/lib/viz/palette";
 import type { Dog } from "@/lib/viz/types";
+import { prefersReducedMotion } from "@/lib/viz/useMedia";
 
 /** Seeded PRNG (FNV-1a hash into mulberry32): the same dog always gets the
  *  same face. */
@@ -138,10 +141,82 @@ function Ear({ dog, f, color, inner }: { dog: Dog; f: Face; color: string; inner
   }
 }
 
-export function DogPortrait({ dog, size = 128 }: { dog: Dog; size?: number }) {
+/** Pupils follow the pointer on the big portrait (and glance at a tap on
+ *  touch screens). Written straight to the DOM in a frame callback: no
+ *  re-render per mouse move. */
+function usePupils(enabled: boolean) {
+  const svg = useRef<SVGSVGElement>(null);
+  const pupils = useRef<(SVGGElement | null)[]>([]);
+  useEffect(() => {
+    if (!enabled || prefersReducedMotion()) return;
+    let raf = 0;
+    let timer = 0;
+    let at = { x: 0, y: 0 };
+    const apply = () => {
+      raf = 0;
+      for (const p of pupils.current) if (p) p.style.transform = `translate(${at.x}px, ${at.y}px)`;
+    };
+    const aim = (px: number, py: number) => {
+      const r = svg.current?.getBoundingClientRect();
+      if (!r) return;
+      const dx = px - (r.left + r.width / 2);
+      const dy = py - (r.top + r.height * 0.47);
+      const d = Math.hypot(dx, dy) || 1;
+      const m = Math.min(1, d / 220) * 1.6;
+      at = { x: (dx / d) * m, y: (dy / d) * m };
+      if (!raf) raf = requestAnimationFrame(apply);
+    };
+    const onMove = (e: PointerEvent) => {
+      if (e.pointerType === "mouse") aim(e.clientX, e.clientY);
+    };
+    const onDown = (e: PointerEvent) => {
+      if (e.pointerType === "mouse") return;
+      aim(e.clientX, e.clientY);
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        at = { x: 0, y: 0 };
+        if (!raf) raf = requestAnimationFrame(apply);
+      }, 1200);
+    };
+    window.addEventListener("pointermove", onMove, { passive: true });
+    window.addEventListener("pointerdown", onDown, { passive: true });
+    return () => {
+      window.removeEventListener("pointermove", onMove);
+      window.removeEventListener("pointerdown", onDown);
+      cancelAnimationFrame(raf);
+      window.clearTimeout(timer);
+    };
+  }, [enabled]);
+  return { svg, pupils };
+}
+
+/** `alive`: "full" on the card (blink, head tilt on hover or tap, ear perk
+ *  when the dog arrives, eyes that follow the pointer); "blink" for small
+ *  thumbnails. Reduced motion turns all of it off. */
+export function DogPortrait({
+  dog,
+  size = 128,
+  alive,
+}: {
+  dog: Dog;
+  size?: number;
+  alive?: "full" | "blink";
+}) {
   const uid = useId().replace(/:/g, "");
+  const full = alive === "full";
+  const { svg, pupils } = usePupils(full);
+  const [tilted, setTilted] = useState(false);
+  const tiltTimer = useRef(0);
+  useEffect(() => () => window.clearTimeout(tiltTimer.current), []);
   const rand = seeded(dog.id);
   const f = face(dog, rand);
+  // Blink timing has its own seed, so the face stays the same as before.
+  const br = seeded(`${dog.id}:blink`);
+  const blinkFor = 3 + br() * 4;
+  const blink = {
+    "--blink": `${blinkFor.toFixed(2)}s`,
+    "--blink-delay": `${(-br() * blinkFor).toFixed(2)}s`,
+  } as CSSProperties;
   const { hw, hh, mw, mh, eyeR, eyeDx } = f;
   const { base, secondary, pattern } = dog.coat;
 
@@ -177,11 +252,20 @@ export function DogPortrait({ dog, size = 128 }: { dog: Dog; size?: number }) {
 
   return (
     <svg
+      ref={svg}
       viewBox="0 0 120 120"
       width={size}
       height={size}
       role="img"
       aria-label={`Drawn portrait of ${dog.name}, a ${dog.colorLabel.toLowerCase()} ${dog.breed.toLowerCase()}`}
+      className={`${alive ? "dog-alive" : ""} ${full ? "dog-full" : ""} ${tilted ? "is-tilted" : ""}`}
+      style={{ "--tilt": `${f.tilt > 0 ? -9 : 9}deg` } as CSSProperties}
+      onPointerDown={(e) => {
+        if (!full || e.pointerType === "mouse") return;
+        setTilted(true);
+        window.clearTimeout(tiltTimer.current);
+        tiltTimer.current = window.setTimeout(() => setTilted(false), 900);
+      }}
     >
       <defs>
         <clipPath id={`frame-${uid}`}>
@@ -213,12 +297,17 @@ export function DogPortrait({ dog, size = 128 }: { dog: Dog; size?: number }) {
           />
         )}
 
+        <g className="dog-head">
         <g transform={`rotate(${f.tilt} ${CX} ${CY + 10})`}>
           {(dog.earType === "prick" || dog.earType === "semi") && (
             <>
-              <Ear dog={dog} f={f} color={earLeft} inner={inner} />
+              <g className="dog-ear" data-ear={dog.earType}>
+                <Ear dog={dog} f={f} color={earLeft} inner={inner} />
+              </g>
               <g transform="translate(120,0) scale(-1,1)">
-                <Ear dog={dog} f={f} color={earRight} inner={inner} />
+                <g className="dog-ear" data-ear={dog.earType}>
+                  <Ear dog={dog} f={f} color={earRight} inner={inner} />
+                </g>
               </g>
             </>
           )}
@@ -297,29 +386,42 @@ export function DogPortrait({ dog, size = 128 }: { dog: Dog; size?: number }) {
 
           {dog.earType !== "prick" && dog.earType !== "semi" && (
             <>
-              <Ear dog={dog} f={f} color={earLeft} inner={inner} />
+              <g className="dog-ear" data-ear={dog.earType}>
+                <Ear dog={dog} f={f} color={earLeft} inner={inner} />
+              </g>
               <g transform="translate(120,0) scale(-1,1)">
-                <Ear dog={dog} f={f} color={earRight} inner={inner} />
+                <g className="dog-ear" data-ear={dog.earType}>
+                  <Ear dog={dog} f={f} color={earRight} inner={inner} />
+                </g>
               </g>
             </>
           )}
 
           {/* eyes */}
-          {[-1, 1].map((s) => (
+          {[-1, 1].map((s, i) => (
             <g key={s}>
               {pips && (
                 <ellipse cx={CX + s * eyeDx} cy={CY - eyeR - 4.5} rx={3.2} ry={2.2} fill={tan} />
               )}
-              {(dark || pattern === "mask") && (
-                <circle cx={CX + s * eyeDx} cy={CY - 1} r={eyeR + 1.3} fill="#5a4a40" />
-              )}
-              <circle cx={CX + s * eyeDx} cy={CY - 1} r={eyeR} fill={EYE} />
-              <circle
-                cx={CX + s * eyeDx - eyeR * 0.32}
-                cy={CY - 1 - eyeR * 0.36}
-                r={eyeR * 0.34}
-                fill="#ffffff"
-              />
+              <g className="dog-eye" style={blink}>
+                {(dark || pattern === "mask") && (
+                  <circle cx={CX + s * eyeDx} cy={CY - 1} r={eyeR + 1.3} fill="#5a4a40" />
+                )}
+                <g
+                  className="dog-pupil"
+                  ref={(el) => {
+                    pupils.current[i] = el;
+                  }}
+                >
+                  <circle cx={CX + s * eyeDx} cy={CY - 1} r={eyeR} fill={EYE} />
+                  <circle
+                    cx={CX + s * eyeDx - eyeR * 0.32}
+                    cy={CY - 1 - eyeR * 0.36}
+                    r={eyeR * 0.34}
+                    fill="#ffffff"
+                  />
+                </g>
+              </g>
             </g>
           ))}
 
@@ -336,6 +438,7 @@ export function DogPortrait({ dog, size = 128 }: { dog: Dog; size?: number }) {
             d={`M${CX - 5.5},${ny} Q${CX},${ny - 2.2} ${CX + 5.5},${ny} Q${CX + 4},${ny + 6} ${CX},${ny + 6.5} Q${CX - 4},${ny + 6} ${CX - 5.5},${ny} Z`}
             fill={nose}
           />
+        </g>
         </g>
       </g>
     </svg>

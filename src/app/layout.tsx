@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Archivo, IBM_Plex_Sans } from "next/font/google";
 import "./globals.css";
 
@@ -17,6 +17,11 @@ export const metadata: Metadata = {
   title: "The world's homeless dogs",
   description:
     "An interactive map of homeless dogs in shelters and on the streets across 74 countries, built on the State of Pet Homelessness Index.",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#eef0eb",
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

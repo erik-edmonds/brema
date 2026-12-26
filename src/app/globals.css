@@ -56,6 +56,20 @@
   ::selection {
     background: rgb(228 87 30 / 0.25);
   }
+
+  /* Taps: no 300ms double-tap wait, no grey flash; pressed states are our own. */
+  html {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  a,
+  button,
+  select,
+  label,
+  [role="button"] {
+    touch-action: manipulation;
+  }
 }
 
 @layer components {
@@ -108,10 +122,134 @@
   }
 }
 
+@layer components {
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* The headline number is hidden until the count-up takes it over, so it
+     doesn't flash at its final value first. Without scripts it shows as is;
+     if the script is slow to start, it shows anyway after 3s. */
+  @media (scripting: enabled) {
+    .intro-pending {
+      visibility: hidden;
+      animation: intro-reveal 0s 3s forwards;
+    }
+  }
+
+  /* Living portraits (DogPortrait). Each eye squashes shut for a moment; the
+     period and phase come from the dog's id, so dogs don't blink in sync. */
+  .dog-alive .dog-eye {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: dog-blink var(--blink, 5s) var(--blink-delay, 0s) infinite;
+  }
+  .dog-full .dog-head {
+    transform-box: view-box;
+    transform-origin: 60px 66px;
+    transition: transform 520ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .dog-full.is-tilted .dog-head {
+    transform: rotate(var(--tilt, 8deg));
+  }
+  @media (hover: hover) {
+    .dog-full:hover .dog-head {
+      transform: rotate(var(--tilt, 8deg));
+    }
+  }
+  .dog-full .dog-ear {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+    animation: dog-ear-perk 420ms cubic-bezier(0.34, 1.56, 0.64, 1) 120ms both;
+  }
+  .dog-full .dog-ear[data-ear="drop"],
+  .dog-full .dog-ear[data-ear="rose"] {
+    transform-origin: 50% 0%;
+  }
+  .dog-full .dog-pupil {
+    transition: transform 140ms ease-out;
+  }
+
+  /* The phone filter sheet: a native <dialog> pinned to the bottom. */
+  .sheet {
+    position: fixed;
+    inset: auto 0 0 0;
+    width: 100%;
+    max-width: 100%;
+    max-height: 88dvh;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-top: 1px solid var(--color-rule);
+    background: var(--color-surface);
+    color: var(--color-ink);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .sheet[open] {
+    animation: sheet-in 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .sheet::backdrop {
+    background: rgb(27 33 31 / 0.4);
+  }
+  .sheet[open]::backdrop {
+    animation: fade-in 200ms ease-out;
+  }
+
+  .peek {
+    animation: sheet-in 240ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+}
+
+@keyframes intro-reveal {
+  to {
+    visibility: visible;
+  }
+}
+@keyframes dog-blink {
+  0%,
+  95%,
+  100% {
+    transform: scaleY(1);
+  }
+  97% {
+    transform: scaleY(0.1);
+  }
+}
+@keyframes dog-ear-perk {
+  0% {
+    transform: rotate(0deg) scaleY(0.9);
+  }
+  45% {
+    transform: rotate(-7deg) scaleY(1.06);
+  }
+  100% {
+    transform: none;
+  }
+}
+@keyframes sheet-in {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
     transition-duration: 0ms !important;
+    animation: none !important;
+  }
+  /* The fallback reveal is an animation too; without motion, just show it. */
+  .intro-pending {
+    visibility: visible !important;
   }
 }

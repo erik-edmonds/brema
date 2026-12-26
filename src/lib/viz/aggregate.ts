@@ -48,30 +48,57 @@ export function monthRange(first: string, last: string): string[] {
   return out;
 }
 
+/** How the timeline groups dogs: by month on desktop, by quarter or year when
+ *  the chart is too narrow for 120 columns. */
+export type BinMode = "month" | "quarter" | "year";
+
+/** "2019-07" -> "2019-07" | "2019-Q3" | "2019". */
+export function binOf(ym: string, mode: BinMode): string {
+  if (mode === "month") return ym;
+  const y = ym.slice(0, 4);
+  return mode === "year" ? y : `${y}-Q${Math.ceil(Number(ym.slice(5, 7)) / 3)}`;
+}
+
+/** Every bin from `first` to `last` inclusive, in order. */
+export function binRange(first: string, last: string, mode: BinMode): string[] {
+  const out: string[] = [];
+  for (const m of monthRange(first, last)) {
+    const b = binOf(m, mode);
+    if (out[out.length - 1] !== b) out.push(b);
+  }
+  return out;
+}
+
 export interface Stacked {
   dog: Dog;
-  month: string;
-  /** Position in its month's stack, 0 at the baseline. */
+  bin: string;
+  /** Position in its bin's stack, 0 at the baseline. */
   level: number;
 }
 
-/** Dogs grouped by month, each month stacked in reason order (the Nobel viz
+/** Dogs grouped by bin, each bin stacked in reason order (the Nobel viz
  *  stacked each year's winners by category). */
-export function stackByMonth(dogs: Dog[]): { stacked: Stacked[]; maxLevel: number } {
+export function stackByBin(dogs: Dog[], mode: BinMode): { stacked: Stacked[]; maxCount: number } {
   const groups = new Map<string, Dog[]>();
   for (const d of dogs) {
-    const g = groups.get(d.since);
+    const key = binOf(d.since, mode);
+    const g = groups.get(key);
     if (g) g.push(d);
-    else groups.set(d.since, [d]);
+    else groups.set(key, [d]);
   }
   const stacked: Stacked[] = [];
-  let maxLevel = 0;
-  for (const [month, g] of groups) {
+  let maxCount = 0;
+  for (const [bin, g] of groups) {
     g.sort((a, b) => REASON_RANK[a.reason] - REASON_RANK[b.reason] || a.id.localeCompare(b.id));
-    g.forEach((dog, level) => stacked.push({ dog, month, level }));
-    maxLevel = Math.max(maxLevel, g.length);
+    g.forEach((dog, level) => stacked.push({ dog, bin, level }));
+    maxCount = Math.max(maxCount, g.length);
   }
-  return { stacked, maxLevel };
+  return { stacked, maxCount };
+}
+
+/** The list's order, newest first; the card's swipe follows it too. */
+export function newestFirst(dogs: Dog[]): Dog[] {
+  return [...dogs].sort((a, b) => b.since.localeCompare(a.since) || a.name.localeCompare(b.name));
 }
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];

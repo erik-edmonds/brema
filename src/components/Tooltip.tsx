@@ -1,4 +1,7 @@
+"use client";
+
 import type { ReactNode } from "react";
+import { useCanHover } from "@/lib/viz/useMedia";
 
 export interface TipState {
   x: number;
@@ -7,9 +10,12 @@ export interface TipState {
 }
 
 /** Positioned above (x, y) inside the nearest relative container; flips to
- *  stay inside the container's width. Never takes pointer events. */
+ *  stay inside the container's width. Never takes pointer events. Touch
+ *  screens get readouts and the card instead: a tooltip opened by a tap has
+ *  no hover to close it. */
 export function Tooltip({ tip, containerWidth }: { tip: TipState | null; containerWidth: number }) {
-  if (!tip) return null;
+  const canHover = useCanHover();
+  if (!tip || !canHover) return null;
   const align = tip.x < 120 ? "0%" : tip.x > containerWidth - 120 ? "-100%" : "-50%";
   return (
     <div
