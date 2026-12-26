@@ -1,0 +1,55 @@
+country,iso3,iso_num,lat,lng,region,profile,population,population_year,gdp_pc,gdp_year,dogs_shelter,dogs_street,neighbors
+Albania,ALB,008,41.1,20.0,europe,free_roaming,2349622,2025,12986,2025,2640,65800,Turkey;Greece;China
+Algeria,DZA,012,28.0,2.6,africa,free_roaming,47435312,2025,6051,2025,105000,1160000,South Africa;Indonesia;Thailand
+Angola,AGO,024,-12.3,17.5,africa,free_roaming,39040039,2025,3106,2025,54700,1400000,South Africa;India;Philippines
+Argentina,ARG,032,-35.0,-64.5,latin_america,free_roaming,45851378,2025,14944,2025,30700,5090000,Mexico;Brazil;China
+Belarus,BLR,112,53.7,28.0,europe,free_roaming,9082690,2025,10283,2025,13900,358000,Turkey;Greece;Brazil
+Bolivia,BOL,068,-16.7,-64.7,latin_america,free_roaming,12581843,2025,5148,2025,4750,901000,Brazil;Mexico;Indonesia
+Bosnia and Herzegovina,BIH,070,44.2,17.8,europe,free_roaming,3140095,2025,10672,2025,4790,123000,Turkey;Greece;Brazil
+Botswana,BWA,072,-22.3,24.7,africa,free_roaming,2562122,2025,7777,2025,8200,74100,South Africa;Thailand;Brazil
+Brunei,BRN,096,4.5,114.7,asia,free_roaming,466330,2025,32160,2025,205,12600,China;Thailand;Greece
+Bulgaria,BGR,100,42.7,25.3,europe,free_roaming,6430284,2025,20431,2025,9660,207000,Turkey;Greece;Mexico
+Cambodia,KHM,116,12.6,104.9,asia,free_roaming,17847982,2025,2872,2025,12400,646000,India;Philippines;Indonesia
+Chile,CHL,152,-30.5,-71.0,latin_america,free_roaming,19859921,2025,17995,2025,15200,1940000,Mexico;Brazil;Turkey
+Colombia,COL,170,4.0,-73.0,latin_america,free_roaming,53425635,2025,8556,2025,38300,4880000,Brazil;Mexico;Thailand
+Croatia,HRV,191,45.4,16.2,europe,managed,3874993,2025,27419,2025,8340,3870,Poland;Lithuania;France
+Czechia,CZE,203,49.8,15.5,europe,managed,10912670,2025,35832,2025,20700,6310,Lithuania;Poland;France
+Ecuador,ECU,218,-1.5,-78.3,latin_america,free_roaming,18289896,2025,7125,2025,19400,1610000,Brazil;Mexico;South Africa
+Egypt,EGY,818,26.5,30.0,africa,free_roaming,118365995,2025,3086,2025,166000,4240000,South Africa;India;Philippines
+Estonia,EST,233,58.7,25.5,europe,managed,1365370,2025,34656,2025,2600,946,Lithuania;Poland;France
+Eswatini,SWZ,748,-26.5,31.5,africa,free_roaming,1256174,2025,4300,2025,744,36300,South Africa;Philippines;Indonesia
+Guyana,GUY,328,5.0,-58.9,latin_america,free_roaming,835986,2025,32016,2025,1050,87000,Mexico;Brazil;Greece
+Hungary,HUN,348,47.2,19.4,europe,managed,9513965,2025,25908,2025,20100,8370,Poland;Lithuania;France
+Kosovo,XKX,,42.6,20.9,europe,free_roaming,1583956,2025,7880,2025,1900,46800,Turkey;Greece;Thailand
+Laos,LAO,418,18.8,103.0,asia,free_roaming,7873046,2025,2325,2025,5530,281000,India;Philippines;Indonesia
+Latvia,LVA,428,56.9,24.9,europe,managed,1852831,2025,26623,2025,3940,1720,Poland;Lithuania;France
+Lesotho,LSO,426,-29.6,28.2,africa,free_roaming,2363325,2025,1066,2025,2790,89000,South Africa;India;Philippines
+Libya,LBY,434,27.0,17.5,africa,free_roaming,7458555,2025,5974,2025,16000,181000,South Africa;Indonesia;Thailand
+Madagascar,MDG,450,-19.4,46.7,africa,free_roaming,32740678,2025,595,2025,36400,1250000,South Africa;India;Philippines
+Malawi,MWI,454,-13.3,34.3,africa,free_roaming,22216120,2025,636,2025,24900,846000,South Africa;India;Philippines
+Malaysia,MYS,458,3.8,102.2,asia,free_roaming,35977838,2025,13139,2025,4710,681000,China;Thailand;Indonesia
+Moldova,MDA,498,47.2,28.5,europe,free_roaming,2377108,2025,8562,2025,2920,70300,Turkey;Greece;Thailand
+Montenegro,MNE,499,42.8,19.3,europe,free_roaming,623115,2025,14995,2025,869,21400,Turkey;Greece;Mexico
+Morocco,MAR,504,31.8,-6.8,africa,free_roaming,38430770,2025,4713,2025,28300,1080000,South Africa;Indonesia;Philippines
+Mozambique,MOZ,508,-17.5,35.5,africa,free_roaming,35631653,2025,661,2025,40000,1360000,South Africa;India;Philippines
+Myanmar,MMR,104,21.0,96.0,asia,free_roaming,54850648,2025,1541,2025,18200,1920000,India;Philippines;Indonesia
+Namibia,NAM,516,-22.5,17.5,africa,free_roaming,3092816,2025,4876,2025,2490,86500,South Africa;Indonesia;Philippines
+North Macedonia,MKD,807,41.6,21.7,europe,free_roaming,1820509,2025,11108,2025,2780,69900,Turkey;Greece;Brazil
+Paraguay,PRY,600,-23.3,-58.0,latin_america,free_roaming,7013078,2025,7027,2025,7480,616000,Brazil;Mexico;South Africa
+Peru,PER,604,-9.5,-75.0,latin_america,free_roaming,34576665,2025,9684,2025,25900,3290000,Brazil;Mexico;Thailand
+Romania,ROU,642,45.9,25.0,europe,free_roaming,19042237,2025,22671,2025,41000,761000,Greece;Turkey;Mexico
+Russia,RUS,643,61.5,97.0,europe,free_roaming,143513328,2025,17547,2025,176000,4130000,Turkey;Greece;Mexico
+Serbia,SRB,688,44.0,20.9,europe,free_roaming,6549901,2025,15504,2025,8980,218000,Turkey;Greece;Mexico
+Singapore,SGP,702,1.35,103.82,asia,managed,6111175,2025,98814,2025,2590,1140,Japan;Australia;Germany
+Slovakia,SVK,703,48.7,19.5,europe,managed,5414429,2025,28540,2025,11900,6080,Poland;Lithuania;France
+Slovenia,SVN,705,46.1,14.8,europe,managed,2132979,2025,37704,2025,3990,917,Lithuania;France;Poland
+Sudan,SDN,729,15.5,30.0,africa,free_roaming,51662147,2025,1165,2025,61800,1940000,South Africa;India;Philippines
+Suriname,SUR,740,4.0,-56.0,latin_america,free_roaming,639850,2025,7416,2025,663,57400,Brazil;Mexico;South Africa
+Timor-Leste,TLS,626,-8.8,125.9,asia,free_roaming,1418517,2025,1410,2025,438,49600,India;Philippines;Indonesia
+Tunisia,TUN,788,34.0,9.5,africa,free_roaming,12348573,2025,4639,2025,8750,350000,South Africa;Indonesia;Philippines
+Ukraine,UKR,804,49.0,31.5,europe,free_roaming,38980376,2025,5866,2025,23000,1030000,Turkey;Greece;Indonesia
+Uruguay,URY,858,-32.8,-56.0,latin_america,free_roaming,3384688,2025,25216,2025,3950,362000,Mexico;Brazil;Greece
+Venezuela,VEN,862,7.0,-66.0,latin_america,free_roaming,28516896,2025,3495,2025,8440,2820000,Brazil;Mexico;Philippines
+Vietnam,VNM,704,16.4,107.4,asia,free_roaming,101598527,2025,5066,2025,3830,2280000,Indonesia;Philippines;Thailand
+Zambia,ZMB,894,-13.5,27.8,africa,free_roaming,21913874,2025,1427,2025,27000,818000,South Africa;India;Philippines
+Zimbabwe,ZWE,716,-19.0,29.8,africa,free_roaming,16950795,2025,2877,2025,23900,611000,South Africa;India;Philippines

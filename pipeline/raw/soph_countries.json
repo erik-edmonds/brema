@@ -1,0 +1,649 @@
+{
+ "data": {
+  "viewcountryindexdetailsqueryMain": {
+   "pageInfo": {
+    "total": 20,
+    "offset": 0
+   },
+   "results": [
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 15.9 million out of 20.95 million cats and dogs in Indonesia are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>8.8K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>5.9K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>4.36M dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>11.52M cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-indonesia.pdf?VersionId=hbVZrxNY31mVrB_wYqJ.pQxOPSgPKUoQ"
+     },
+     "vccountrystatecoun1": {
+      "name": "Indonesia"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>76</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>9 out of 10</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>cat owners in Indonesia say it is good for their wellbeing to have a cat for company.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 6.13 million out of 12.87 million cats and dogs in Turkey are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>66.5K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>17.7K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>1.66M dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>4.38M cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/SoPH-Turkey.pdf?VersionId=DjIVxOUSxDyq6w1lDd0FRkpAIWRTY3lO"
+     },
+     "vccountrystatecoun1": {
+      "name": "Turkey"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>48</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>84%</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>of people in Turkey see a stay dog at least once a week</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 2.38 million out of 9.91 million cats and dogs in Thailand are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>22.9K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>5.7K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>1.6M dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>752.9K cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/SoPH-Thailand.pdf?VersionId=R0gHLIOsVdrF1kjc2hbf18jxPLs8EBW2"
+     },
+     "vccountrystatecoun1": {
+      "name": "Thailand"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>17</p>"
+     },
+     "ttitlestraydogshea": null,
+     "tparagraphstraydog": {
+      "processed": "<p>In Thailand, the most important criterion for choosing a pet is how cute it is.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 4.05 million out of 18.6 million cats and dogs in South Africa are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>325K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>325K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>1.7M dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>1.7M cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/SoPH-South-Africa.pdf?VersionId=2DsmI2J4tUhfsGzH9go0DVFn0Xg6uU_X"
+     },
+     "vccountrystatecoun1": {
+      "name": "South Africa"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>22</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>26%</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>of people considering getting a dog in South Africa say they wouldn't get one from a shelter as they worry it would have behavioral problems.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 949.9K out of 12.34M cats and dogs in Poland are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>92.4K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>32.5K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>75K dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>750K cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/SoPH-Poland.pdf?VersionId=cG.R9DSm1uogH_YA2ke8frLtJdyKhDh1"
+     },
+     "vccountrystatecoun1": {
+      "name": "Poland"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>8</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>Health condition</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>is the most important factor when choosing a dog in Poland.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 13.11 million out of 32.19 million cats and dogs in the Philippines are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>2.6K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>730cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>8.01M dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>5.1M cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-philippines.pdf?VersionId=BnLO14yud1VH1Xyb3QPMB.s2z8PM.q4E"
+     },
+     "vccountrystatecoun1": {
+      "name": "Philippines"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>41</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>Nearly two thirds</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>of dog and cat owners in the Philippines are thinking of rehoming their pet in the next 12 months.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 257.5K out of 2.18 million cats and dogs in New Zealand are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>13.8K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>42.8K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>4.9K dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>196K cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-new-zealand.pdf?VersionId=X_Eg3RS5yEY7oNwpN4ZG3r_QkmG7dvyh"
+     },
+     "vccountrystatecoun1": {
+      "name": "New Zealand"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>12</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>80%</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>of lost dogs were found. Of all the countries surveyed, it's in New Zealand that lost dogs are most likely to be found again.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 28 million out of 88 million cats and dogs in Mexico are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>96K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>32K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>18.8M dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>9.1M cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-mexico.pdf?VersionId=u165zTLZXGxuoeBClPNnrAwBrtFYN3UH"
+     },
+     "vccountrystatecoun1": {
+      "name": "Mexico"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>32</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>86%</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>of dog owners in Mexico would recommend adopting a dog from a shelter.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 18.5K out of 382.3K cats and dogs in Lithuania are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>5.2K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>4.9K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>4K dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>4.9K cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-lithuania.pdf?VersionId=Ve0reoioCe8H.sgXDyjWUh3Jrhqy55sa"
+     },
+     "vccountrystatecoun1": {
+      "name": "Lithuania"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>5</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>60%</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>&nbsp;of lost cats were found. Of all countries surveyed, it's in Lithuania that lost cats are most likely to be found.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 2.28 million out of 18.33 million cats and dogs in Japan are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>27.6K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>44.8K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>24.9K dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>2.18M cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-japan.pdf?VersionId=ZgX_bZeGL7gC1pVK5aDWwj8nG7Cilgq8"
+     },
+     "vccountrystatecoun1": {
+      "name": "Japan"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>12</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>In Japan,</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>pet shops are the most common place to acquire a dog.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 45.33 million out of 231.8 million cats and dogs in the United States are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>2.3 million dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>2.1 million cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>5.9 million dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>35 million cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-03/SoPH-United-States.pdf?VersionId=DCvCnD5xqf16.n6EFGxFNl8dPjO6Y8vE"
+     },
+     "vccountrystatecoun1": {
+      "name": "United States"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>20</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>Almost 1 in 4&nbsp;</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>dog owners in the US are thinking of rehoming their pet in the next 12 months, and 1 in 5 of them state it is due to behavioral problems.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 2.06 million out of 27.86 million cats and dogs in Germany are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>21K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>35K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>1.7K dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>2M cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-germany.pdf?VersionId=IOhnwBTOIYukiHAu4dOj81H4hext.DXD"
+     },
+     "vccountrystatecoun1": {
+      "name": "Germany"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>7</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>In Germany,</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>size is more important than breed when choosing a dog.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 2.83 million out of 4 million cats and dogs in Greece are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>67.5K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>67.5K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>693K dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>2M cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-greece.pdf?VersionId=Fy9UvabEEBAbDRxH0FhSM..XB6b889fl"
+     },
+     "vccountrystatecoun1": {
+      "name": "Greece"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>69</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>53%</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>of cat owners in Greece got their cat when they found it or took it in as a stray.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 1.2 million out of 24.11 million cats and dogs in France are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>102.4K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>201.6K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>1K dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>900K cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-france.pdf?VersionId=gWEGIZpOATRDhf0CkEGfoqDshVJY7Pew"
+     },
+     "vccountrystatecoun1": {
+      "name": "France"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>5</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>The top criteria</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>when people in France choose a cat is the way it reacts the first time they meet it.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 4.18 million out of 20.18 million cats and dogs in Canada are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>39K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>116.6K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>1.12M dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>2.91M cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-canada.pdf?VersionId=djAPx.pRTIpLc_.Ju.5D9rm0k8havoJc"
+     },
+     "vccountrystatecoun1": {
+      "name": "Canada"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>21</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>The biggest barrier</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>to dog ownership in Canada is the level of long-term commitment required.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 30.19 million out of 121.3 million cats and dogs in Brazil are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>177.6K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>7.4K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>20M dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>10M cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-brazil.pdf?VersionId=4_bMrcOErcjtDUe9IpQNVQdY1geGY.JV"
+     },
+     "vccountrystatecoun1": {
+      "name": "Brazil"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>25</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>39%&nbsp;</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p class=\"p1\">39% of people in Brazil have lost a dog, and only 34% of lost dogs are ever found.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 69.3 million out of 100 million cats and dogs in India are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>8M dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>800K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>52.5M dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>8M cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-india.pdf?VersionId=Byl8J.XLXoADkNQc2Zss7ZSZoCP4EpUu"
+     },
+     "vccountrystatecoun1": {
+      "name": "India"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>69</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>39%</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>of cat owners in India chose their pet because of its color.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 328.3K out of 10.55M cats and dogs in Australia are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>61.7K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>117.7K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>38.2K dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>110.7K cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-australia.pdf?VersionId=OmvWhR0AdsyoL.gfPpBf2QXUAqt.16Tp"
+     },
+     "vccountrystatecoun1": {
+      "name": "Australia"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>3</p>"
+     },
+     "ttitlestraydogshea": null,
+     "tparagraphstraydog": {
+      "processed": "<p>The biggest barrier to cat ownership amongst those surveyed in Australia is the issue of cats killing birds and wildlife.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 131.85 million out of 255.5 million cats and dogs in China are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>180K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>20K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>26.3M dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>105.3M cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-china.pdf?VersionId=W_rgCkAkPF6HH.m77klxEXb4oOKduFEi"
+     },
+     "vccountrystatecoun1": {
+      "name": "China"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>52</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>19%</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>of lost cats are ever found. Of all the countries surveyed, it's in China that lost cats are least likely to be found again.</p>"
+     }
+    },
+    {
+     "ttitleheroheading3": {
+      "processed": "<p>This means 1.16 million out of 24.73 million cat and dogs in the United Kingdom are homeless</p>"
+     },
+     "ttextinshelterskpi": {
+      "processed": "<p>63.8K dogs</p>"
+     },
+     "ttextinshelterskpi1": {
+      "processed": "<p>75.3K cats</p>"
+     },
+     "ttextonthestreetsk": {
+      "processed": "<p>49.3K dogs</p>"
+     },
+     "ttextonthestreetsk1": {
+      "processed": "<p>970K cats</p>"
+     },
+     "lctaseedatabuttonl": {
+      "url": "https://cms.stateofpethomelessness.com/s3media/2024-01/SoPH-United-Kingdom_0.pdf?VersionId=f3Jg0dd5XJ8NtTRc8su1TPpX2MNWc9Oy"
+     },
+     "vccountrystatecoun1": {
+      "name": "United Kingdom"
+     },
+     "tvaluehomelessperc1": {
+      "processed": "<p>5</p>"
+     },
+     "ttitlestraydogshea": {
+      "processed": "<p>3 in 10</p>"
+     },
+     "tparagraphstraydog": {
+      "processed": "<p>people in the UK have lost a cat in the past and only 56% of them ever got their cat back.</p>"
+     }
+    }
+   ]
+  }
+ },
+ "_fetched": "2026-12-23"
+}

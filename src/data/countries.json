@@ -1,0 +1,1715 @@
+{
+ "source": {
+  "name": "State of Pet Homelessness Index",
+  "url": "https://www.stateofpethomelessness.com/",
+  "fetched": "2026-12-23"
+ },
+ "population": {
+  "name": "World Bank, SP.POP.TOTL",
+  "url": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+ },
+ "gdp": {
+  "name": "World Bank, NY.GDP.PCAP.CD",
+  "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+ },
+ "snapshot": "2023-12",
+ "seed": 20231201,
+ "countries": [
+  {
+   "name": "Albania",
+   "iso3": "ALB",
+   "isoNum": "008",
+   "lat": 41.1,
+   "lng": 20.0,
+   "population": 2349622,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Turkey",
+    "Greece",
+    "China"
+   ],
+   "dogs": {
+    "shelter": 2640,
+    "street": 65800
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Algeria",
+   "iso3": "DZA",
+   "isoNum": "012",
+   "lat": 28.0,
+   "lng": 2.6,
+   "population": 47435312,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "Indonesia",
+    "Thailand"
+   ],
+   "dogs": {
+    "shelter": 105000,
+    "street": 1160000
+   },
+   "sample": {
+    "shelter": 6,
+    "street": 13
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Angola",
+   "iso3": "AGO",
+   "isoNum": "024",
+   "lat": -12.3,
+   "lng": 17.5,
+   "population": 39040039,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "India",
+    "Philippines"
+   ],
+   "dogs": {
+    "shelter": 54700,
+    "street": 1400000
+   },
+   "sample": {
+    "shelter": 6,
+    "street": 14
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Argentina",
+   "iso3": "ARG",
+   "isoNum": "032",
+   "lat": -35.0,
+   "lng": -64.5,
+   "population": 45851378,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Mexico",
+    "Brazil",
+    "China"
+   ],
+   "dogs": {
+    "shelter": 30700,
+    "street": 5090000
+   },
+   "sample": {
+    "shelter": 11,
+    "street": 27
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Australia",
+   "iso3": "AUS",
+   "isoNum": "036",
+   "lat": -25.0,
+   "lng": 134.0,
+   "population": 27611026,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 61700,
+    "street": 38200
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 3
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-australia.pdf"
+  },
+  {
+   "name": "Belarus",
+   "iso3": "BLR",
+   "isoNum": "112",
+   "lat": 53.7,
+   "lng": 28.0,
+   "population": 9082690,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Turkey",
+    "Greece",
+    "Brazil"
+   ],
+   "dogs": {
+    "shelter": 13900,
+    "street": 358000
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 7
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Bolivia",
+   "iso3": "BOL",
+   "isoNum": "068",
+   "lat": -16.7,
+   "lng": -64.7,
+   "population": 12581843,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Brazil",
+    "Mexico",
+    "Indonesia"
+   ],
+   "dogs": {
+    "shelter": 4750,
+    "street": 901000
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 11
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "isoNum": "070",
+   "lat": 44.2,
+   "lng": 17.8,
+   "population": 3140095,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Turkey",
+    "Greece",
+    "Brazil"
+   ],
+   "dogs": {
+    "shelter": 4790,
+    "street": 123000
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Botswana",
+   "iso3": "BWA",
+   "isoNum": "072",
+   "lat": -22.3,
+   "lng": 24.7,
+   "population": 2562122,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "Thailand",
+    "Brazil"
+   ],
+   "dogs": {
+    "shelter": 8200,
+    "street": 74100
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Brazil",
+   "iso3": "BRA",
+   "isoNum": "076",
+   "lat": -10.0,
+   "lng": -52.0,
+   "population": 212812405,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 177600,
+    "street": 20000000
+   },
+   "sample": {
+    "shelter": 22,
+    "street": 53
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-brazil.pdf"
+  },
+  {
+   "name": "Brunei",
+   "iso3": "BRN",
+   "isoNum": "096",
+   "lat": 4.5,
+   "lng": 114.7,
+   "population": 466330,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "China",
+    "Thailand",
+    "Greece"
+   ],
+   "dogs": {
+    "shelter": 205,
+    "street": 12600
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Bulgaria",
+   "iso3": "BGR",
+   "isoNum": "100",
+   "lat": 42.7,
+   "lng": 25.3,
+   "population": 6430284,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Turkey",
+    "Greece",
+    "Mexico"
+   ],
+   "dogs": {
+    "shelter": 9660,
+    "street": 207000
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Cambodia",
+   "iso3": "KHM",
+   "isoNum": "116",
+   "lat": 12.6,
+   "lng": 104.9,
+   "population": 17847982,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "India",
+    "Philippines",
+    "Indonesia"
+   ],
+   "dogs": {
+    "shelter": 12400,
+    "street": 646000
+   },
+   "sample": {
+    "shelter": 4,
+    "street": 9
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Canada",
+   "iso3": "CAN",
+   "isoNum": "124",
+   "lat": 56.0,
+   "lng": -100.0,
+   "population": 41651653,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 39000,
+    "street": 1120000
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 13
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-canada.pdf"
+  },
+  {
+   "name": "Chile",
+   "iso3": "CHL",
+   "isoNum": "152",
+   "lat": -30.5,
+   "lng": -71.0,
+   "population": 19859921,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Mexico",
+    "Brazil",
+    "Turkey"
+   ],
+   "dogs": {
+    "shelter": 15200,
+    "street": 1940000
+   },
+   "sample": {
+    "shelter": 7,
+    "street": 16
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "China",
+   "iso3": "CHN",
+   "isoNum": "156",
+   "lat": 34.0,
+   "lng": 104.0,
+   "population": 1406585000,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 180000,
+    "street": 26300000
+   },
+   "sample": {
+    "shelter": 26,
+    "street": 59
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-china.pdf"
+  },
+  {
+   "name": "Colombia",
+   "iso3": "COL",
+   "isoNum": "170",
+   "lat": 4.0,
+   "lng": -73.0,
+   "population": 53425635,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Brazil",
+    "Mexico",
+    "Thailand"
+   ],
+   "dogs": {
+    "shelter": 38300,
+    "street": 4880000
+   },
+   "sample": {
+    "shelter": 11,
+    "street": 26
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Croatia",
+   "iso3": "HRV",
+   "isoNum": "191",
+   "lat": 45.4,
+   "lng": 16.2,
+   "population": 3874993,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Poland",
+    "Lithuania",
+    "France"
+   ],
+   "dogs": {
+    "shelter": 8340,
+    "street": 3870
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 3
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Czechia",
+   "iso3": "CZE",
+   "isoNum": "203",
+   "lat": 49.8,
+   "lng": 15.5,
+   "population": 10912670,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Lithuania",
+    "Poland",
+    "France"
+   ],
+   "dogs": {
+    "shelter": 20700,
+    "street": 6310
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 3
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Ecuador",
+   "iso3": "ECU",
+   "isoNum": "218",
+   "lat": -1.5,
+   "lng": -78.3,
+   "population": 18289896,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Brazil",
+    "Mexico",
+    "South Africa"
+   ],
+   "dogs": {
+    "shelter": 19400,
+    "street": 1610000
+   },
+   "sample": {
+    "shelter": 6,
+    "street": 15
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Egypt",
+   "iso3": "EGY",
+   "isoNum": "818",
+   "lat": 26.5,
+   "lng": 30.0,
+   "population": 118365995,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "India",
+    "Philippines"
+   ],
+   "dogs": {
+    "shelter": 166000,
+    "street": 4240000
+   },
+   "sample": {
+    "shelter": 10,
+    "street": 25
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Estonia",
+   "iso3": "EST",
+   "isoNum": "233",
+   "lat": 58.7,
+   "lng": 25.5,
+   "population": 1365370,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Lithuania",
+    "Poland",
+    "France"
+   ],
+   "dogs": {
+    "shelter": 2600,
+    "street": 946
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 3
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Eswatini",
+   "iso3": "SWZ",
+   "isoNum": "748",
+   "lat": -26.5,
+   "lng": 31.5,
+   "population": 1256174,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "Philippines",
+    "Indonesia"
+   ],
+   "dogs": {
+    "shelter": 744,
+    "street": 36300
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "France",
+   "iso3": "FRA",
+   "isoNum": "250",
+   "lat": 46.5,
+   "lng": 2.5,
+   "population": 68997455,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 102400,
+    "street": 1000
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 3
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-france.pdf"
+  },
+  {
+   "name": "Germany",
+   "iso3": "DEU",
+   "isoNum": "276",
+   "lat": 51.0,
+   "lng": 10.0,
+   "population": 83522129,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 21000,
+    "street": 1700
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 3
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-germany.pdf"
+  },
+  {
+   "name": "Greece",
+   "iso3": "GRC",
+   "isoNum": "300",
+   "lat": 39.3,
+   "lng": 22.0,
+   "population": 10369461,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 67500,
+    "street": 693000
+   },
+   "sample": {
+    "shelter": 4,
+    "street": 10
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-greece.pdf"
+  },
+  {
+   "name": "Guyana",
+   "iso3": "GUY",
+   "isoNum": "328",
+   "lat": 5.0,
+   "lng": -58.9,
+   "population": 835986,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Mexico",
+    "Brazil",
+    "Greece"
+   ],
+   "dogs": {
+    "shelter": 1050,
+    "street": 87000
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Hungary",
+   "iso3": "HUN",
+   "isoNum": "348",
+   "lat": 47.2,
+   "lng": 19.4,
+   "population": 9513965,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Poland",
+    "Lithuania",
+    "France"
+   ],
+   "dogs": {
+    "shelter": 20100,
+    "street": 8370
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 3
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "India",
+   "iso3": "IND",
+   "isoNum": "356",
+   "lat": 22.0,
+   "lng": 79.0,
+   "population": 1463865525,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 8000000,
+    "street": 52500000
+   },
+   "sample": {
+    "shelter": 39,
+    "street": 90
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-india.pdf"
+  },
+  {
+   "name": "Indonesia",
+   "iso3": "IDN",
+   "isoNum": "360",
+   "lat": -2.5,
+   "lng": 117.0,
+   "population": 285721236,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 8800,
+    "street": 4360000
+   },
+   "sample": {
+    "shelter": 10,
+    "street": 25
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-indonesia.pdf"
+  },
+  {
+   "name": "Japan",
+   "iso3": "JPN",
+   "isoNum": "392",
+   "lat": 36.5,
+   "lng": 138.5,
+   "population": 123366734,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 27600,
+    "street": 24900
+   },
+   "sample": {
+    "shelter": 4,
+    "street": 4
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-japan.pdf"
+  },
+  {
+   "name": "Kosovo",
+   "iso3": "XKX",
+   "isoNum": "",
+   "lat": 42.6,
+   "lng": 20.9,
+   "population": 1583956,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Turkey",
+    "Greece",
+    "Thailand"
+   ],
+   "dogs": {
+    "shelter": 1900,
+    "street": 46800
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Laos",
+   "iso3": "LAO",
+   "isoNum": "418",
+   "lat": 18.8,
+   "lng": 103.0,
+   "population": 7873046,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "India",
+    "Philippines",
+    "Indonesia"
+   ],
+   "dogs": {
+    "shelter": 5530,
+    "street": 281000
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 6
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Latvia",
+   "iso3": "LVA",
+   "isoNum": "428",
+   "lat": 56.9,
+   "lng": 24.9,
+   "population": 1852831,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Poland",
+    "Lithuania",
+    "France"
+   ],
+   "dogs": {
+    "shelter": 3940,
+    "street": 1720
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 3
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Lesotho",
+   "iso3": "LSO",
+   "isoNum": "426",
+   "lat": -29.6,
+   "lng": 28.2,
+   "population": 2363325,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "India",
+    "Philippines"
+   ],
+   "dogs": {
+    "shelter": 2790,
+    "street": 89000
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Libya",
+   "iso3": "LBY",
+   "isoNum": "434",
+   "lat": 27.0,
+   "lng": 17.5,
+   "population": 7458555,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "Indonesia",
+    "Thailand"
+   ],
+   "dogs": {
+    "shelter": 16000,
+    "street": 181000
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Lithuania",
+   "iso3": "LTU",
+   "isoNum": "440",
+   "lat": 55.3,
+   "lng": 23.9,
+   "population": 2889128,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 5200,
+    "street": 4000
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 3
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-lithuania.pdf"
+  },
+  {
+   "name": "Madagascar",
+   "iso3": "MDG",
+   "isoNum": "450",
+   "lat": -19.4,
+   "lng": 46.7,
+   "population": 32740678,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "India",
+    "Philippines"
+   ],
+   "dogs": {
+    "shelter": 36400,
+    "street": 1250000
+   },
+   "sample": {
+    "shelter": 6,
+    "street": 13
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Malawi",
+   "iso3": "MWI",
+   "isoNum": "454",
+   "lat": -13.3,
+   "lng": 34.3,
+   "population": 22216120,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "India",
+    "Philippines"
+   ],
+   "dogs": {
+    "shelter": 24900,
+    "street": 846000
+   },
+   "sample": {
+    "shelter": 4,
+    "street": 11
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Malaysia",
+   "iso3": "MYS",
+   "isoNum": "458",
+   "lat": 3.8,
+   "lng": 102.2,
+   "population": 35977838,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "China",
+    "Thailand",
+    "Indonesia"
+   ],
+   "dogs": {
+    "shelter": 4710,
+    "street": 681000
+   },
+   "sample": {
+    "shelter": 4,
+    "street": 10
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Mexico",
+   "iso3": "MEX",
+   "isoNum": "484",
+   "lat": 23.5,
+   "lng": -102.0,
+   "population": 131946900,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 96000,
+    "street": 18800000
+   },
+   "sample": {
+    "shelter": 22,
+    "street": 50
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-mexico.pdf"
+  },
+  {
+   "name": "Moldova",
+   "iso3": "MDA",
+   "isoNum": "498",
+   "lat": 47.2,
+   "lng": 28.5,
+   "population": 2377108,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Turkey",
+    "Greece",
+    "Thailand"
+   ],
+   "dogs": {
+    "shelter": 2920,
+    "street": 70300
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Montenegro",
+   "iso3": "MNE",
+   "isoNum": "499",
+   "lat": 42.8,
+   "lng": 19.3,
+   "population": 623115,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Turkey",
+    "Greece",
+    "Mexico"
+   ],
+   "dogs": {
+    "shelter": 869,
+    "street": 21400
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Morocco",
+   "iso3": "MAR",
+   "isoNum": "504",
+   "lat": 31.8,
+   "lng": -6.8,
+   "population": 38430770,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "Indonesia",
+    "Philippines"
+   ],
+   "dogs": {
+    "shelter": 28300,
+    "street": 1080000
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 12
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Mozambique",
+   "iso3": "MOZ",
+   "isoNum": "508",
+   "lat": -17.5,
+   "lng": 35.5,
+   "population": 35631653,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "India",
+    "Philippines"
+   ],
+   "dogs": {
+    "shelter": 40000,
+    "street": 1360000
+   },
+   "sample": {
+    "shelter": 6,
+    "street": 14
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Myanmar",
+   "iso3": "MMR",
+   "isoNum": "104",
+   "lat": 21.0,
+   "lng": 96.0,
+   "population": 54850648,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "India",
+    "Philippines",
+    "Indonesia"
+   ],
+   "dogs": {
+    "shelter": 18200,
+    "street": 1920000
+   },
+   "sample": {
+    "shelter": 7,
+    "street": 16
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Namibia",
+   "iso3": "NAM",
+   "isoNum": "516",
+   "lat": -22.5,
+   "lng": 17.5,
+   "population": 3092816,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "Indonesia",
+    "Philippines"
+   ],
+   "dogs": {
+    "shelter": 2490,
+    "street": 86500
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "New Zealand",
+   "iso3": "NZL",
+   "isoNum": "554",
+   "lat": -41.5,
+   "lng": 173.0,
+   "population": 5324700,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 13800,
+    "street": 4900
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 3
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-new-zealand.pdf"
+  },
+  {
+   "name": "North Macedonia",
+   "iso3": "MKD",
+   "isoNum": "807",
+   "lat": 41.6,
+   "lng": 21.7,
+   "population": 1820509,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Turkey",
+    "Greece",
+    "Brazil"
+   ],
+   "dogs": {
+    "shelter": 2780,
+    "street": 69900
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Paraguay",
+   "iso3": "PRY",
+   "isoNum": "600",
+   "lat": -23.3,
+   "lng": -58.0,
+   "population": 7013078,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Brazil",
+    "Mexico",
+    "South Africa"
+   ],
+   "dogs": {
+    "shelter": 7480,
+    "street": 616000
+   },
+   "sample": {
+    "shelter": 4,
+    "street": 9
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Peru",
+   "iso3": "PER",
+   "isoNum": "604",
+   "lat": -9.5,
+   "lng": -75.0,
+   "population": 34576665,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Brazil",
+    "Mexico",
+    "Thailand"
+   ],
+   "dogs": {
+    "shelter": 25900,
+    "street": 3290000
+   },
+   "sample": {
+    "shelter": 9,
+    "street": 21
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Philippines",
+   "iso3": "PHL",
+   "isoNum": "608",
+   "lat": 12.5,
+   "lng": 122.0,
+   "population": 116786962,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 2600,
+    "street": 8010000
+   },
+   "sample": {
+    "shelter": 14,
+    "street": 33
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/soph-philippines.pdf"
+  },
+  {
+   "name": "Poland",
+   "iso3": "POL",
+   "isoNum": "616",
+   "lat": 52.0,
+   "lng": 19.5,
+   "population": 36415130,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 92400,
+    "street": 75000
+   },
+   "sample": {
+    "shelter": 4,
+    "street": 4
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/SoPH-Poland.pdf"
+  },
+  {
+   "name": "Romania",
+   "iso3": "ROU",
+   "isoNum": "642",
+   "lat": 45.9,
+   "lng": 25.0,
+   "population": 19042237,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Greece",
+    "Turkey",
+    "Mexico"
+   ],
+   "dogs": {
+    "shelter": 41000,
+    "street": 761000
+   },
+   "sample": {
+    "shelter": 4,
+    "street": 11
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Russia",
+   "iso3": "RUS",
+   "isoNum": "643",
+   "lat": 61.5,
+   "lng": 97.0,
+   "population": 143513328,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Turkey",
+    "Greece",
+    "Mexico"
+   ],
+   "dogs": {
+    "shelter": 176000,
+    "street": 4130000
+   },
+   "sample": {
+    "shelter": 10,
+    "street": 24
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Serbia",
+   "iso3": "SRB",
+   "isoNum": "688",
+   "lat": 44.0,
+   "lng": 20.9,
+   "population": 6549901,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Turkey",
+    "Greece",
+    "Mexico"
+   ],
+   "dogs": {
+    "shelter": 8980,
+    "street": 218000
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Singapore",
+   "iso3": "SGP",
+   "isoNum": "702",
+   "lat": 1.35,
+   "lng": 103.82,
+   "population": 6111175,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Japan",
+    "Australia",
+    "Germany"
+   ],
+   "dogs": {
+    "shelter": 2590,
+    "street": 1140
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 3
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Slovakia",
+   "iso3": "SVK",
+   "isoNum": "703",
+   "lat": 48.7,
+   "lng": 19.5,
+   "population": 5414429,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Poland",
+    "Lithuania",
+    "France"
+   ],
+   "dogs": {
+    "shelter": 11900,
+    "street": 6080
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 3
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Slovenia",
+   "iso3": "SVN",
+   "isoNum": "705",
+   "lat": 46.1,
+   "lng": 14.8,
+   "population": 2132979,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Lithuania",
+    "France",
+    "Poland"
+   ],
+   "dogs": {
+    "shelter": 3990,
+    "street": 917
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 3
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "South Africa",
+   "iso3": "ZAF",
+   "isoNum": "710",
+   "lat": -29.0,
+   "lng": 24.5,
+   "population": 64747319,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 325000,
+    "street": 1700000
+   },
+   "sample": {
+    "shelter": 7,
+    "street": 17
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/SoPH-South-Africa.pdf"
+  },
+  {
+   "name": "Sudan",
+   "iso3": "SDN",
+   "isoNum": "729",
+   "lat": 15.5,
+   "lng": 30.0,
+   "population": 51662147,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "India",
+    "Philippines"
+   ],
+   "dogs": {
+    "shelter": 61800,
+    "street": 1940000
+   },
+   "sample": {
+    "shelter": 7,
+    "street": 16
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Suriname",
+   "iso3": "SUR",
+   "isoNum": "740",
+   "lat": 4.0,
+   "lng": -56.0,
+   "population": 639850,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Brazil",
+    "Mexico",
+    "South Africa"
+   ],
+   "dogs": {
+    "shelter": 663,
+    "street": 57400
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Thailand",
+   "iso3": "THA",
+   "isoNum": "764",
+   "lat": 15.5,
+   "lng": 101.0,
+   "population": 71619863,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 22900,
+    "street": 1600000
+   },
+   "sample": {
+    "shelter": 6,
+    "street": 15
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/SoPH-Thailand.pdf"
+  },
+  {
+   "name": "Timor-Leste",
+   "iso3": "TLS",
+   "isoNum": "626",
+   "lat": -8.8,
+   "lng": 125.9,
+   "population": 1418517,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "India",
+    "Philippines",
+    "Indonesia"
+   ],
+   "dogs": {
+    "shelter": 438,
+    "street": 49600
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 5
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Tunisia",
+   "iso3": "TUN",
+   "isoNum": "788",
+   "lat": 34.0,
+   "lng": 9.5,
+   "population": 12348573,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "Indonesia",
+    "Philippines"
+   ],
+   "dogs": {
+    "shelter": 8750,
+    "street": 350000
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 7
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Turkey",
+   "iso3": "TUR",
+   "isoNum": "792",
+   "lat": 39.0,
+   "lng": 35.0,
+   "population": 85878556,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 66500,
+    "street": 1660000
+   },
+   "sample": {
+    "shelter": 7,
+    "street": 15
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/SoPH-Turkey.pdf"
+  },
+  {
+   "name": "Ukraine",
+   "iso3": "UKR",
+   "isoNum": "804",
+   "lat": 49.0,
+   "lng": 31.5,
+   "population": 38980376,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Turkey",
+    "Greece",
+    "Indonesia"
+   ],
+   "dogs": {
+    "shelter": 23000,
+    "street": 1030000
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 12
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "United Kingdom",
+   "iso3": "GBR",
+   "isoNum": "826",
+   "lat": 53.0,
+   "lng": -1.5,
+   "population": 69502000,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 63800,
+    "street": 49300
+   },
+   "sample": {
+    "shelter": 5,
+    "street": 3
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-01/SoPH-United-Kingdom_0.pdf"
+  },
+  {
+   "name": "United States",
+   "iso3": "USA",
+   "isoNum": "840",
+   "lat": 39.0,
+   "lng": -98.0,
+   "population": 341784857,
+   "populationYear": 2025,
+   "modeled": false,
+   "neighbors": [],
+   "dogs": {
+    "shelter": 2300000,
+    "street": 5900000
+   },
+   "sample": {
+    "shelter": 14,
+    "street": 34
+   },
+   "reportUrl": "https://cms.stateofpethomelessness.com/s3media/2024-03/SoPH-United-States.pdf"
+  },
+  {
+   "name": "Uruguay",
+   "iso3": "URY",
+   "isoNum": "858",
+   "lat": -32.8,
+   "lng": -56.0,
+   "population": 3384688,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Mexico",
+    "Brazil",
+    "Greece"
+   ],
+   "dogs": {
+    "shelter": 3950,
+    "street": 362000
+   },
+   "sample": {
+    "shelter": 3,
+    "street": 7
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Venezuela",
+   "iso3": "VEN",
+   "isoNum": "862",
+   "lat": 7.0,
+   "lng": -66.0,
+   "population": 28516896,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Brazil",
+    "Mexico",
+    "Philippines"
+   ],
+   "dogs": {
+    "shelter": 8440,
+    "street": 2820000
+   },
+   "sample": {
+    "shelter": 8,
+    "street": 20
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Vietnam",
+   "iso3": "VNM",
+   "isoNum": "704",
+   "lat": 16.4,
+   "lng": 107.4,
+   "population": 101598527,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "Indonesia",
+    "Philippines",
+    "Thailand"
+   ],
+   "dogs": {
+    "shelter": 3830,
+    "street": 2280000
+   },
+   "sample": {
+    "shelter": 8,
+    "street": 17
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Zambia",
+   "iso3": "ZMB",
+   "isoNum": "894",
+   "lat": -13.5,
+   "lng": 27.8,
+   "population": 21913874,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "India",
+    "Philippines"
+   ],
+   "dogs": {
+    "shelter": 27000,
+    "street": 818000
+   },
+   "sample": {
+    "shelter": 4,
+    "street": 11
+   },
+   "reportUrl": null
+  },
+  {
+   "name": "Zimbabwe",
+   "iso3": "ZWE",
+   "isoNum": "716",
+   "lat": -19.0,
+   "lng": 29.8,
+   "population": 16950795,
+   "populationYear": 2025,
+   "modeled": true,
+   "neighbors": [
+    "South Africa",
+    "India",
+    "Philippines"
+   ],
+   "dogs": {
+    "shelter": 23900,
+    "street": 611000
+   },
+   "sample": {
+    "shelter": 4,
+    "street": 9
+   },
+   "reportUrl": null
+  }
+ ]
+}
